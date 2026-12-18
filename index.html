@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offshore Academy Angola — formação e conteúdos educativos em Saúde, Segurança e Ambiente para a indústria petrolífera e offshore.">
+  <meta name="theme-color" content="#102b46">
+  <title>Offshore Academy Angola | Formação para o setor offshore</title>
+  <style>
+    :root{--navy:#102b46;--navy2:#081d31;--gold:#d5a33b;--ink:#172536;--muted:#64748b;--paper:#f4f6f8;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,29,49,.97);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.06em;font-size:.95rem}
+    .mark{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900}
+    .brand small{display:block;font-size:.62rem;letter-spacing:.18em;color:#d8e1eb;font-weight:500}
+    nav{display:flex;align-items:center;gap:24px;font-size:.9rem}nav a:hover{color:var(--gold)}
+    .menu{display:none;background:none;color:#fff;border:1px solid #536577;border-radius:8px;padding:8px 12px;font-size:1.2rem}
+    .hero{color:#fff;background:linear-gradient(90deg,rgba(5,22,39,.94),rgba(5,22,39,.62)),url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:590px;display:flex;align-items:center}
+    .hero-content{max-width:720px;padding:88px 0}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.08;margin:18px 0 22px;letter-spacing:-.035em}
+    .hero p{font-size:1.12rem;color:#e2e8f0;max-width:620px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:5px;font-weight:800;border:1px solid transparent;transition:.2s}
+    .primary{background:var(--gold);color:#15283a}.primary:hover{background:#e6b94f;transform:translateY(-1px)}
+    .outline{border-color:#d9e2ec;color:#fff}.outline:hover{border-color:var(--gold);color:var(--gold)}
+    section{padding:82px 0}.section-head{max-width:700px;margin-bottom:34px}.section-head h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;color:var(--navy);margin:8px 0 14px}.section-head p{color:var(--muted);margin:0}
+    .eyebrow.dark{color:#9b711d}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:26px;box-shadow:0 8px 24px rgba(15,35,55,.05)}
+    .card .symbol{width:46px;height:46px;border-radius:8px;background:#f8f0df;color:#946b19;display:grid;place-items:center;font-size:1.35rem;margin-bottom:16px}
+    .card h3{color:var(--navy);margin:0 0 8px}.card p{color:var(--muted);margin:0}
+    .about{background:var(--paper)}.about-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+    .about-panel{background:var(--navy);color:#fff;padding:34px;border-radius:10px;border-left:5px solid var(--gold)}
+    .about-panel h3{margin-top:0;color:var(--gold)}.about-panel p{color:#e2e8f0}
+    .course{display:grid;grid-template-columns:1fr 1.1fr;gap:30px;align-items:stretch}
+    .course-visual{min-height:330px;border-radius:10px;background:linear-gradient(135deg,rgba(8,29,49,.2),rgba(8,29,49,.8)),url('https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1100&q=85') center/cover}
+    .course-info{padding:12px 0}.tag{display:inline-block;background:#f8f0df;color:#805b13;padding:5px 10px;border-radius:3px;font-size:.75rem;font-weight:800}
+    .course-info h3{font-size:1.8rem;color:var(--navy);line-height:1.2;margin:14px 0}.course-info p,.course-info li{color:var(--muted)}
+    .course-info ul{padding-left:20px}.course-info .btn{margin-top:12px}
+    .store{background:var(--paper)}.product{display:flex;gap:24px;align-items:center;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:26px}
+    .book{flex:0 0 150px;aspect-ratio:3/4;background:linear-gradient(155deg,#173c5b,#071b2e);color:#fff;border:3px solid var(--gold);box-shadow:8px 8px 0 #d9e0e7;display:flex;flex-direction:column;justify-content:space-between;padding:16px}
+    .book small{color:var(--gold);letter-spacing:.13em;font-weight:800}.book strong{font-size:1.35rem;line-height:1.12}.book span{font-size:.65rem;color:#dbe5ef}
+    .product-info h3{font-size:1.6rem;color:var(--navy);margin:0 0 8px}.product-info p{color:var(--muted)}
+    .contact{background:var(--navy2);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#cbd5e1}
+    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.contact-card{padding:22px;border:1px solid #43566a;border-radius:8px}.contact-card b{display:block;color:var(--gold);margin-bottom:6px}.contact-card a{overflow-wrap:anywhere}
+    footer{background:#061522;color:#b9c5d1;padding:25px 0;font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .wa{position:fixed;right:20px;bottom:20px;z-index:30;background:#20b968;color:#fff;border-radius:999px;padding:13px 18px;font-weight:800;box-shadow:0 8px 25px #0004}
+    @media(max-width:760px){nav{display:none;position:absolute;left:0;right:0;top:76px;background:var(--navy2);padding:18px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.about-layout,.course{grid-template-columns:1fr}.hero{min-height:540px}.hero-content{padding:70px 0}.product{align-items:flex-start;flex-direction:column}.contact-grid{grid-template-columns:1fr}section{padding:62px 0}.brand{font-size:.8rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><span class="mark">OA</span><span>OFFSHORE ACADEMY<small>ANGOLA</small></span></a>
+    <button class="menu" aria-label="Abrir menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#inicio">Início</a><a href="#sobre">Quem somos</a><a href="#formacoes">Formações</a><a href="#ebooks">Ebooks</a><a href="#contactos">Contactos</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow">Formação • Segurança • Desenvolvimento</div>
+      <h1>Prepare o seu futuro no setor petrolífero.</h1>
+      <p>Desenvolvemos conhecimentos e competências para preparar jovens e profissionais para os desafios da indústria petrolífera, do gás e das operações offshore.</p>
+      <div class="actions"><a class="btn primary" href="#formacoes">Conhecer as formações</a><a class="btn outline" href="#ebooks">Explorar os ebooks</a></div>
+    </div></div>
+  </section>
+  <section id="sobre">
+    <div class="wrap about-layout">
+      <div class="section-head">
+        <div class="eyebrow dark">Sobre a academia</div><h2>Conhecimento que prepara. Formação que transforma.</h2>
+        <p>A Offshore Academy Angola é uma iniciativa de formação e educação profissional orientada para conteúdos técnicos e competências relevantes para o setor petrolífero, industrial e offshore.</p>
+        <p>O nosso objetivo é tornar o conhecimento mais acessível e apoiar o desenvolvimento profissional através de recursos educativos e formações online.</p>
+      </div>
+      <div class="about-panel"><h3>A nossa missão</h3><p>Promover o desenvolvimento de conhecimentos e competências técnicas através de conteúdos educativos e programas de formação orientados para as necessidades do mercado.</p><h3>A nossa visão</h3><p>Contribuir para o crescimento da formação técnica e profissional ligada à indústria petrolífera e offshore em Angola.</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap"><div class="section-head"><div class="eyebrow dark">Áreas de aprendizagem</div><h2>Conhecimentos para desenvolver competências</h2><p>Conteúdos educativos organizados para apoiar a aprendizagem e a preparação profissional.</p></div>
+      <div class="grid">
+        <article class="card"><div class="symbol">⛑</div><h3>Saúde e Segurança (HSE)</h3><p>Princípios de prevenção, identificação de perigos, avaliação de riscos e cultura de segurança.</p></article>
+        <article class="card"><div class="symbol">⚙</div><h3>Indústria e operações</h3><p>Conhecimentos introdutórios sobre ambientes industriais, operações e boas práticas profissionais.</p></article>
+        <article class="card"><div class="symbol">📘</div><h3>Materiais educativos</h3><p>Ebooks e recursos digitais para estudar, rever conceitos e desenvolver conhecimentos.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="formacoes">
+    <div class="wrap"><div class="section-head"><div class="eyebrow dark">Formação em destaque</div><h2>Comece pelos fundamentos de HSE</h2><p>Uma introdução aos conceitos essenciais de Saúde, Segurança e Ambiente.</p></div>
+      <div class="course"><div class="course-visual" role="img" aria-label="Ambiente industrial"></div><div class="course-info"><span class="tag">FORMAÇÃO INTRODUTÓRIA</span><h3>Fundamentos de HSE</h3><p>Saúde, Segurança e Ambiente na Indústria Petrolífera e Offshore.</p><ul><li>Conceitos fundamentais de HSE.</li><li>Identificação de perigos e avaliação de riscos.</li><li>Prevenção de acidentes e incidentes.</li><li>Equipamentos de proteção individual e cultura de segurança.</li></ul><p>Para informações sobre futuras turmas e inscrições, contacte a academia.</p><a class="btn primary" href="https://wa.me/244930182295?text=Ol%C3%A1%21%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20as%20inscri%C3%A7%C3%B5es%20nas%20forma%C3%A7%C3%B5es%20da%20Offshore%20Academy%20Angola." target="_blank" rel="noopener">Consultar inscrições</a></div></div>
+    </div>
+  </section>
+  <section class="store" id="ebooks">
+    <div class="wrap"><div class="section-head"><div class="eyebrow dark">Loja digital</div><h2>Aprenda ao seu ritmo</h2><p>Materiais digitais para apoiar o seu percurso de aprendizagem.</p></div>
+      <div class="product"><div class="book"><small>OFFSHORE ACADEMY ANGOLA</small><strong>FUNDAMENTOS<br>DE HSE</strong><span>SAÚDE • SEGURANÇA • AMBIENTE</span></div><div class="product-info"><span class="tag">EBOOK DIGITAL • PDF</span><h3>Fundamentos de HSE</h3><p>Um guia introdutório para compreender os fundamentos de Saúde, Segurança e Ambiente na indústria petrolífera e offshore.</p><p>Adquira o ebook através da plataforma de pagamento Kursinha.</p><a class="btn primary" href="https://pay.kursinha.com/c/6b23dde961cad3d46ce4ac28" target="_blank" rel="noopener">Comprar agora</a></div></div>
+    </div>
+  </section>
+  <section class="contact" id="contactos">
+    <div class="wrap"><div class="section-head"><div class="eyebrow">Fale connosco</div><h2>Estamos disponíveis para ajudar.</h2><p>Entre em contacto para obter informações sobre os ebooks e as formações da Offshore Academy Angola.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><b>WhatsApp institucional</b><a href="https://wa.me/244930182295" target="_blank" rel="noopener">+244 930 182 295</a></div>
+        <div class="contact-card"><b>Email</b><a href="mailto:alexmoyo357@gmail.com">alexmoyo357@gmail.com</a></div>
+        <div class="contact-card"><b>Localização</b><span>Angola</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Offshore Academy Angola. Todos os direitos reservados.</span><span>Conhecimento que prepara. Formação que transforma.</span></div></footer>
+<a class="wa" href="https://wa.me/244930182295?text=Ol%C3%A1%21%20Entrei%20em%20contacto%20atrav%C3%A9s%20do%20website%20da%20Offshore%20Academy%20Angola." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">WhatsApp ↗</a>
+</body>
+</html>
